@@ -619,9 +619,9 @@ if (!prompts.length) {
       <p>${escapeHtml(p.result || "No outcome yet.")}</p>
       <p class="muted">${escapeHtml(p.tools || "")}</p>
       <div class="saved-actions">
-        <button class="btn" type="button" data-load-id="${p.id}">Load</button>
-        <button class="btn" type="button" data-copy-id="${p.id}">Copy</button>
-        <button class="btn" type="button" data-delete-id="${p.id}">Delete</button>
+        <button class="btn btn-left" type="button" data-load-id="${p.id}">Load</button>
+        <button class="btn btn-left" type="button" data-copy-id="${p.id}">Copy</button>
+        <button class="btn btn-left" type="button" data-delete-id="${p.id}">Delete</button>
       </div>
     </div>
   `;
