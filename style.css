@@ -1255,8 +1255,8 @@ p {
 
 @media (max-width: 860px) {
 
-  /* filter chips are excluded: their labels sit centred, not left-aligned */
-  button:not(.primary):not(.theme-btn):not(.back-to-top):not(.filter-chip),
+  /* filter chips and the nav Menu button are excluded: their labels sit centred, not left-aligned */
+  button:not(.primary):not(.theme-btn):not(.back-to-top):not(.filter-chip):not(.menu-btn),
   .btn:not(.primary) {
     text-align: left;
     padding-left: 16px;
