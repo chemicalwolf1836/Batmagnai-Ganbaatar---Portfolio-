@@ -195,6 +195,9 @@ header.site-header{
   align-items: center;
   border: 1px solid var(--line);
   background: var(--surface);
+  /* Buttons don't inherit text color. Without this the browser picks one, which
+     can come out white on this white background. */
+  color: var(--text);
   border-radius: 12px;
   padding: 10px 12px;
   min-height: var(--tap);
