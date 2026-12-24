@@ -68,6 +68,7 @@ scale incrementally.
 - `.card` — white panel, 1px border, border-radius var(--radius), hover lifts with red border tint
 - `.badge` — pill shape, red-tinted bg, used for project type labels
 - `.btn` — rounded button; `.btn.primary` = red bg, white text
+- `.btn-left` — add to a `.btn` outside `.hero` when its label should sit left on mobile
 - `.kicker` — mono font label with red angular mark (clip-path polygon)
 - `.highlight` — inline red text (#dc2626) for emphasis
 - `.brand-mark` — small red parallelogram shape (clip-path polygon) in nav
