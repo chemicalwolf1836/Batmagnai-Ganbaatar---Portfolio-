@@ -17,7 +17,7 @@
   * { margin: 0; padding: 0; box-sizing: border-box; }
   html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   body {
-    font-family: "Helvetica Neue", Arial, sans-serif;
+    font-family: Arial, "Helvetica Neue", sans-serif;
     color: #232323;
     font-size: 10.8px;
     line-height: 1.42;
@@ -80,7 +80,7 @@
     <div class="entry-sub">Next.js · TypeScript · Claude API · Supabase · Framer Motion · Mapbox</div>
     <ul>
       <li>Built an AI travel-discovery app with a multi-mode interface - natural-language chat, guided choice chips, and one-tap Surprise Me - powered by the Claude API</li>
-      <li>Engineered 5 API routes: destination suggestions, packing list, itinerary builder, similar-destination finder, and item enrichment</li>
+      <li>Engineered server-side API routes for destination suggestions with structured JSON output, packing lists, day-by-day itineraries, visa and safety guidance, and group polls</li>
       <li>Implemented 3D card tilt with image parallax, a cinematic stagger reveal, and an animated aurora background with Framer Motion</li>
       <li>Built result caching in Supabase with SHA-256 preference hashing - "show more" bypasses cache to return fresh destinations every time</li>
     </ul>
@@ -91,7 +91,7 @@
     <div class="entry-sub">Next.js · TypeScript · Tailwind CSS · Web Speech API · PWA · Vitest</div>
     <ul>
       <li>Built an offline-first vocabulary trainer for language exams - audio-first recall via the browser's SpeechSynthesis API, so it speaks with zero network and no audio files</li>
-      <li>Engineered a Leitner spaced-repetition core as pure, deterministic functions with injected time, covered by 157 unit tests; units unlock by mastery, not a fixed calendar</li>
+      <li>Engineered a Leitner spaced-repetition core as pure, deterministic functions with injected time, backed by a 263-test suite; units unlock by mastery, not a fixed calendar</li>
       <li>Designed a modular multi-course engine - a new language or test is one data file plus one registry line, with no change to the scheduler</li>
       <li>Shipped an installable PWA with a hand-written, unit-tested service worker - pages network-first with a cached fallback, assets cache-first; Next.js static export enforces the offline constraint at build time</li>
     </ul>
